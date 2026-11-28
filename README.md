@@ -170,6 +170,7 @@ Solving Leetcode Daily Problems to keep in touch with the DSA.
 | [3886-sum-of-sortable-integers](https://github.com/SavVySIDD/Leetcode_POTDs/tree/master/3886-sum-of-sortable-integers) |
 | [3903-smallest-stable-index-i](https://github.com/SavVySIDD/Leetcode_POTDs/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/SavVySIDD/Leetcode_POTDs/tree/master/3904-smallest-stable-index-ii) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/SavVySIDD/Leetcode_POTDs/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -421,6 +422,7 @@ Solving Leetcode Daily Problems to keep in touch with the DSA.
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/SavVySIDD/Leetcode_POTDs/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SavVySIDD/Leetcode_POTDs/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/SavVySIDD/Leetcode_POTDs/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/SavVySIDD/Leetcode_POTDs/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -467,6 +469,7 @@ Solving Leetcode Daily Problems to keep in touch with the DSA.
 | [3731-find-missing-elements](https://github.com/SavVySIDD/Leetcode_POTDs/tree/master/3731-find-missing-elements) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SavVySIDD/Leetcode_POTDs/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/SavVySIDD/Leetcode_POTDs/tree/master/3886-sum-of-sortable-integers) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/SavVySIDD/Leetcode_POTDs/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Counting Sort
 |  |
 | ------- |
@@ -719,6 +722,7 @@ Solving Leetcode Daily Problems to keep in touch with the DSA.
 | [2812-find-the-safest-path-in-a-grid](https://github.com/SavVySIDD/Leetcode_POTDs/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/SavVySIDD/Leetcode_POTDs/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3620-network-recovery-pathways](https://github.com/SavVySIDD/Leetcode_POTDs/tree/master/3620-network-recovery-pathways) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/SavVySIDD/Leetcode_POTDs/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Matrix
 |  |
 | ------- |
